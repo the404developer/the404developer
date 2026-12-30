@@ -2,7 +2,7 @@
 
 # Hi, I'm Adel Ghafari
 
-### Aspiring AI Engineer | Machine Learning & Deep Learning
+### AI Engineer | Machine Learning & Deep Learning
 
 **Building Intelligent Solutions with AI**
 
@@ -15,7 +15,7 @@
 
 ## About Me
 
-I'm Adel Ghafari, an aspiring AI Engineer passionate about building intelligent solutions with Artificial Intelligence. I'm following a structured learning path — from Python and the mathematics behind AI to Data Analysis, Machine Learning, Deep Learning, and modern Generative AI — and turning each step into hands-on projects.
+I'm Adel Ghafari, an AI Engineer passionate about building intelligent solutions with Artificial Intelligence. I'm following a structured learning path — from Python and the mathematics behind AI to Data Analysis, Machine Learning, Deep Learning, and modern Generative AI — and turning each step into hands-on projects.
 
 My current focus is on Machine Learning, Deep Learning, LLMs, RAG, and AI Agents. I enjoy solving real problems, learning new technologies, and building practical software and AI applications.
 
@@ -70,17 +70,23 @@ My goal is to become a professional AI Engineer, build intelligent real-world ap
 
 ## Tools & Libraries
 
+## Tools & Libraries
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter" />
   <img src="https://skillicons.dev/icons?i=sklearn" width="48" height="48" alt="scikit-learn" />
-  <img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48" alt="TensorFlow" />
   <br />
+  <img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48" alt="TensorFlow" />
   <img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch" />
+  <img src="https://cdn.simpleicons.org/langchain" width="48" height="48" alt="LangChain" />
   <img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI" />
   <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
+  <br />
   <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
   <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
   <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
