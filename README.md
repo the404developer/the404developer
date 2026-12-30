@@ -1,71 +1,73 @@
-# 👋 Hi, I'm Adel Ghafari
+# Hi, I'm Adel Ghafari 👋
 
 ### Aspiring AI Engineer | Machine Learning & Deep Learning
 
-I'm passionate about Artificial Intelligence and building intelligent systems.
-
-Currently, I'm following a structured learning path in AI Engineering, progressing from Python programming and mathematics to Machine Learning, Deep Learning, and Generative AI.
-
-My goal is to turn theoretical knowledge into practical skills through real-world projects.
+I'm passionate about Artificial Intelligence and building intelligent solutions. I'm focused on developing my skills in AI Engineering, Machine Learning, Deep Learning, and Generative AI.
 
 ---
 
-### 🎯 My AI Engineering Roadmap
+### 🚀 Skills & Technologies
 
-- 🐍 Python Programming & Software Development
-- 📊 Data Analysis & Data Processing
-- 📐 Mathematics, Statistics & Probability
-- 🤖 Machine Learning
-- 🧠 Deep Learning
-- 👁️ Computer Vision
-- ✨ Generative AI & Large Language Models
-- 🔗 RAG & AI Agents
+- Python Programming
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- Mathematics, Statistics & Probability
+- Data Analysis & Data Science
+- Data Visualization
+- Machine Learning
+- Deep Learning
+- Natural Language Processing (NLP)
+- Computer Vision
+- Generative AI
+- Large Language Models (LLMs)
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- AI Agents
+- API Development
+- Database Management
+- Software Development
+- Model Deployment & MLOps
+- Git & GitHub
+- Docker
 
-### 🛠️ Technologies & Tools
+### 🛠️ Tools & Libraries
 
-**Programming & Data**
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- TensorFlow
+- Keras
+- PyTorch
+- FastAPI
+- MySQL
+- Git
+- Docker
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+---
 
-**Machine Learning & Deep Learning**
-
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-
-**Backend & Development Tools**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### 🚀 Featured Projects
+### 💻 Featured Project
 
 **Product Management System**
 
-A modular desktop application built with Python, PyQt6, FastAPI, MySQL, and Docker.
+A desktop-based product management application built with Python, PyQt6, FastAPI, SQLAlchemy, MySQL, and Docker.
 
-**AI & Machine Learning Projects**
-
-Exploring and developing practical projects in Machine Learning, Deep Learning, and Computer Vision.
-
-### 📈 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=the404developer&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=the404developer&layout=compact&theme=tokyonight&hide_border=true)
+[View Project](https://github.com/the404developer/product-management-system)
 
 ---
 
-### 📫 Connect with Me
+### 🎯 Career Goal
+
+My goal is to become a professional AI Engineer, build real-world intelligent applications, and continuously grow in the fields of Artificial Intelligence and Machine Learning.
+
+---
+
+### 📫 Connect With Me
 
 - GitHub: [@the404developer](https://github.com/the404developer)
+- Website: [404developer.ir](https://404developer.ir)
 
 ---
 
-*Always learning, experimenting, and building intelligent systems.*
+*Always learning, building, and improving.*
