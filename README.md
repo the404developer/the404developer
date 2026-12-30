@@ -53,6 +53,9 @@ My goal is to become a professional AI Engineer, build intelligent real-world ap
 ![RAG](https://img.shields.io/badge/RAG-0D9488?style=flat-square)
 ![AI Agents](https://img.shields.io/badge/AI_Agents-0891B2?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-155E75?style=flat-square)
+![Fine-tuning & LoRA](https://img.shields.io/badge/Fine--tuning_%26_LoRA-7E22CE?style=flat-square)
+![Embeddings & Vector DB](https://img.shields.io/badge/Embeddings_%26_Vector_DB-0369A1?style=flat-square)
+![LangChain & LlamaIndex](https://img.shields.io/badge/LangChain_%26_LlamaIndex-0F766E?style=flat-square)
 
 **Backend & Data**
 
@@ -107,5 +110,13 @@ A desktop-based product management application built with Python and PyQt6, feat
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=the404developer&theme=tokyonight" />
 
 <img width="95%" src="https://streak-stats.demolab.com?user=the404developer&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Always Learning, Building & Improving**
 
 </div>
