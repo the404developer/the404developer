@@ -56,12 +56,8 @@ My focus is on AI Engineering, Machine Learning, Deep Learning, and Generative A
 
 ## 🛠️ Tools & Libraries
 
-## 🛠️ Tools & Libraries
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,numpy,pandas,matplotlib,sklearn,tensorflow,pytorch,fastapi,mysql,git,github,docker&perline=6](https://skillicons.dev/icons?i=python,numpy,pandas,matplotlib,sklearn,tensorflow,pytorch,fastapi,mysql,git,github,docker\&perline=6)" /> \</p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,numpy,pandas,matplotlib,sklearn,tensorflow,pytorch,fastapi,mysql,git,github,docker&perline=6" />
-</p>
----
 
 ## 💻 Featured Projects
 
