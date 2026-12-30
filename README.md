@@ -49,7 +49,6 @@ My focus is on AI Engineering, Machine Learning, Deep Learning, and Generative A
 ![API Development](https://img.shields.io/badge/API_Development-009688?style=for-the-badge)
 ![Databases](https://img.shields.io/badge/Database_Management-4479A1?style=for-the-badge)
 ![Software Development](https://img.shields.io/badge/Software_Development-455A64?style=for-the-badge)
-![MLOps](https://img.shields.io/badge/MLOps-536D8D?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git_%26_GitHub-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
