@@ -15,18 +15,20 @@
 
 ## About Me
 
-I'm passionate about Artificial Intelligence and building intelligent solutions. My focus is on AI Engineering, Machine Learning, Deep Learning, and Generative AI. I enjoy learning new technologies, solving problems, and developing practical software and AI projects.
+I'm Adel Ghafari, an aspiring AI Engineer passionate about building intelligent solutions with Artificial Intelligence. I'm following a structured learning path — from Python and the mathematics behind AI to Data Analysis, Machine Learning, Deep Learning, and modern Generative AI — and turning each step into hands-on projects.
+
+My current focus is on Machine Learning, Deep Learning, LLMs, RAG, and AI Agents. I enjoy solving real problems, learning new technologies, and building practical software and AI applications.
 
 My goal is to become a professional AI Engineer, build intelligent real-world applications, and contribute to meaningful projects in Artificial Intelligence.
 
 <h2 dir="rtl" align="right">درباره من</h2>
 
 <p dir="rtl" align="right">
-من عادل غفاری هستم و به حوزه هوش مصنوعی و توسعه راهکارهای هوشمند علاقه دارم.
+من عادل غفاری هستم؛ به هوش مصنوعی و ساخت راهکارهای هوشمند علاقه دارم و مسیر یادگیری‌ام را به‌صورت منظم از پایتون و ریاضیات هوش مصنوعی شروع کرده‌ام و قدم‌به‌قدم تا تحلیل داده، یادگیری ماشین، یادگیری عمیق و هوش مصنوعی مولد پیش می‌روم؛ هر مرحله را با ساخت پروژه‌های عملی تمرین می‌کنم.
 </p>
 
 <p dir="rtl" align="right">
-تمرکز من بر مهندسی هوش مصنوعی، یادگیری ماشین، یادگیری عمیق و هوش مصنوعی مولد است. هدفم توسعه دانش فنی، حل مسائل واقعی و ساخت پروژه‌های کاربردی در دنیای هوش مصنوعی است.
+تمرکز فعلی من روی یادگیری ماشین، یادگیری عمیق، مدل‌های زبانی بزرگ، RAG و عامل‌های هوشمند است. هدفم این است که به یک مهندس هوش مصنوعی حرفه‌ای تبدیل شوم، مسائل واقعی را با کمک هوش مصنوعی حل کنم و پروژه‌های کاربردی و اثرگذار بسازم.
 </p>
 
 ---
